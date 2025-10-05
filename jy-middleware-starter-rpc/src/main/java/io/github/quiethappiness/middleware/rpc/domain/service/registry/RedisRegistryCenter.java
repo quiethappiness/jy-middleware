@@ -6,12 +6,6 @@ import redis.clients.jedis.JedisPoolConfig;
 
 import java.util.concurrent.TimeUnit;
 
-/**
- * 博  客：http://bugstack.cn
- * 公众号：bugstack虫洞栈 | 沉淀、分享、成长，让自己和他人都能有所收获！
- * create by 小傅哥
- * redis 模拟RPC注册中心
- */
 public class RedisRegistryCenter {
 
     private static Jedis jedis;   //非切片额客户端连接
